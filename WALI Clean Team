@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WALI Clean Team | Din Städfirma i Örebro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <nav class="bg-white shadow-sm p-4 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">WALI Clean Team</h1>
+            <a href="tel:0700000000" class="bg-blue-600 text-white px-5 py-2 rounded-full font-bold">Ring Oss</a>
+        </div>
+    </nav>
+
+    <header class="bg-blue-600 py-20 px-4 text-center text-white">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4 text-white">Professionell Städning i Örebro</h2>
+        <p class="text-xl mb-8 opacity-90 text-white">Vi garanterar ett skinande rent resultat för hem och företag.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="#boka" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-bold text-lg shadow-lg">Boka Flyttstädning</a>
+            <a href="#tjanster" class="bg-transparent border-2 border-white px-8 py-3 rounded-lg font-bold text-lg">Våra Tjänster</a>
+        </div>
+    </header>
+
+    <section id="tjanster" class="max-w-6xl mx-auto py-20 px-4">
+        <h3 class="text-3xl font-bold text-center mb-12">Vad kan vi hjälpa dig med?</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <div class="text-4xl mb-4">🏠</div>
+                <h4 class="text-xl font-bold mb-2">Flyttstädning</h4>
+                <p class="text-slate-600">Garanterad besiktning och fast pris. Vi tar hand om allt enligt branschens alla regler.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <div class="text-4xl mb-4">✨</div>
+                <h4 class="text-xl font-bold mb-2">Hemstädning</h4>
+                <p class="text-slate-600">Återkommande städning varje eller varannan vecka. Njut av ett rent hem med RUT-avdrag.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <div class="text-4xl mb-4">🏢</div>
+                <h4 class="text-xl font-bold mb-2">Kontorsstädning</h4>
+                <p class="text-slate-600">Vi skapar en fräsch arbetsmiljö för dina anställda i Örebro med omnejd.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-12 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
+            <div>
+                <h4 class="text-2xl font-bold mb-4 text-white">WALI Clean Team</h4>
+                <p class="text-slate-400">Din pålitliga partner för städning i Örebro. Vi innehar F-skattsedel och försäkring.</p>
+            </div>
+            <div class="text-right">
+                <p class="text-slate-400">Kontakt: info@wali.nu</p>
+                <p class="text-slate-400">Mellringevägen 88, Örebro</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
